@@ -96,27 +96,27 @@ Actively contributing to industry-standard ecosystems, cloud frameworks, and hig
 
 ### 📊 GitHub Diagnostics & Analytics
 
+### 📊 GitHub Diagnostics & Analytics
+
 <div align="center">
 
   <table border="0">
     <tr>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=dhaiirryyaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d9&count_private=true" alt="GitHub Stats" width="410" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dhaiirryyaa&theme=tokyonight" alt="GitHub Stats" width="410" />
       </td>
       <td>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=dhaiirryyaa&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=ff7b72&currStreakLabel=79c0ff" alt="Streak Stats" width="410" />
+        <img src="https://streak-stats.demolab.com/?user=dhaiirryyaa&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=ff7b72&currStreakLabel=79c0ff&timezone=Asia%2FKolkata" alt="Streak Stats" width="410" />
       </td>
     </tr>
     <tr>
       <td colspan="2" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhaiirryyaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="450" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dhaiirryyaa&theme=tokyonight" alt="Top Languages" width="450" />
       </td>
     </tr>
   </table>
 
 </div>
-
----
 
 ### 📡 Connect & Collaborate
 
