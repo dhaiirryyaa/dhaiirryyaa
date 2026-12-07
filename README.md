@@ -1,6 +1,6 @@
 <div align="center">
 
-  <!-- Header Banner -->
+  
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,18,24&height=220&section=header&text=Dhairya%20Khandelwal&fontSize=42&fontAlignY=38&desc=Software%20Engineer%20%7C%20Open%20Source%20Contributor%20%7C%20Systems%20%26%20Cloud&descAlignY=58&descAlign=50&fontColor=ffffff" width="100%"/>
 
   <!-- Typing SVG Animation -->
